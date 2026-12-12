@@ -1,0 +1,91 @@
+FOOD LOG - SETUP STEPS
+======================
+About 10 minutes. You need: your Windows PC, your iPhone, and the GitHub
+account you already made for Gym Log.
+
+
+Part 1. On the PC: put the app online
+-------------------------------------
+
+1. Unpack the download.
+   Find food-log.zip in your Downloads folder. Right-click it, choose
+   "Extract All", then click "Extract". A folder named food-log opens
+   with 9 files in it (8 app files plus this one). Leave that window open.
+
+2. Sign in at https://github.com with the same account as Gym Log.
+
+3. Make a new place for this app (Gym Log stays where it is).
+   At the top right, click the "+" and choose "New repository".
+     Repository name: food
+     Choose: Public
+     Turn on: Add a README file
+   Click "Create repository".
+
+4. Upload the files.
+   Click "Add file", then "Upload files".
+   In the food-log folder window, click any file, press Ctrl+A to select
+   all of them, and drag them onto the GitHub page.
+   Drag the files themselves, not the folder.
+   When they are all listed, click the green "Commit changes" button.
+
+5. Switch the website on.
+   Click "Settings" in the row of tabs near the top.
+   In the list on the left, click "Pages".
+   Under "Build and deployment":
+     Source: Deploy from a branch
+     Branch: main, and / (root)
+   Click "Save".
+
+6. Open the app's address.
+   Wait two minutes, then reload the page. A box at the top says
+   "Your site is live at" with an address like
+       https://USERNAME.github.io/food/
+   (USERNAME is the same one in your Gym Log address.)
+   Click "Visit site". Food Log opens and shows a square code.
+   If you get a "404" page, wait a few more minutes and reload.
+
+
+Part 2. On the iPhone: put it on your Home Screen
+-------------------------------------------------
+
+7. Point the iPhone Camera at the square code on the PC screen and tap
+   the link. It opens in Safari and shows a page of steps.
+
+8. Do the steps on that page:
+     Tap the ... button beside the address bar, then "Share".
+     Scroll down and tap "Add to Home Screen".
+     Leave "Open as Web App" switched on, then tap "Add".
+
+9. Close Safari. While you have Wi-Fi or signal, open the new Food Log
+   icon. Tap More. When "Works with no signal" says "Ready", you're done.
+   (If it says "Getting ready", close the app and open it once more.)
+
+Always open Food Log from that icon. Anything typed into the Safari page
+is not saved in the app.
+
+
+Where your logs are saved
+-------------------------
+On the iPhone, inside the Food Log app's own storage, in two copies.
+Nothing is sent to GitHub, Claude or anyone else. GitHub holds only the
+app itself, which has no personal data in it. Gym Log's logs are kept
+separately and are never touched by Food Log.
+
+What erases the logs: deleting the Food Log icon from the Home Screen,
+erasing the iPhone, or "Erase everything" on the More tab.
+Closing the app, restarting the phone and iOS updates do not.
+
+
+Backups
+-------
+More tab, "Back up now", then "Save to Files" and pick iCloud Drive.
+The file is compressed: a whole year of logs is roughly 25 KB.
+To restore: More tab, "Restore from a backup file", pick the file.
+The app reminds you on the Today tab when it has been a week.
+
+
+Updating later
+--------------
+If I send you a new version, upload the changed files to the same
+"food" repository the same way (Add file, Upload files, Commit changes).
+Wait about 5 minutes, then close Food Log fully and open it again.
